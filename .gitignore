@@ -1,0 +1,12 @@
+﻿build/
+dist/
+downloads/
+__pycache__/
+*.pyc
+*.spec
+*.jks
+*.keystore
+*.p12
+*.pfx
+update_app.ps1
+Publish-Repo.ps1
